@@ -1,60 +1,68 @@
-# Lab Git and SSH
+# Lab 2-1: Subnet Design
 
 
 ## Common Responses
 
-This lab was working with Git and Cloning, Pushing, and Pulling, a Git Repo. It then also uses the Git to pass a key to allow passwordless SSHing.
+This lab focused on Creating, Designing, and Building a Network, with Subnets and VLANS to match the appropriate computer type.
 
 ## Notes
-* Install Git on Docker01
-* Use Git to clone the Repo
-* Create a PAT in Github to authenticate for Git
-* Now actually Clone the Repo
-* On MGMT01, Download GitBash
-   * This is basically a linux shell used on Windows to run Git commands
-* Add Files on Windows, Pull them on Ubuntu
-* Generate a key pair on Web01
-* Copy this public key to the Repo
-* Pull the Repo
-* Create a new user and give it the key and permissions to SSH without a password
-   * Script Syntax 
-```
-#secure-ssh.sh
-#author dthomsen116
+* Making the original address was done with 10.x.0.0/16 where x is the number of the day you were born.
 
 
-#creates a new user using $1 parameter
-sudo adduser $1
-sudo mkdir /home/$1/.ssh
-
-#adds a public key from a local repo or curled from the remote repo
-sudo cp /home/david/Git_SSH/linux/public-keys/id_rsa.pub /home/$1/.ssh/authorized_keys
-sudo chmod 700 /home/$1/.ssh
-sudo chmod 600 /home/$1/.ssh/authorized_keys
-sudo chown -R $1:$1 /home/$1/.ssh
-
-#removes roots ability to ssh in on Centos
-#sudo sed -i "s/PermitRootLogin yes/PermitRootLogin no" /etc/ssh/sshd_config
-#sudo systemctl restart ssh sshd
-```
+* Using this address, we had to fill out the table used for subnetting the VLANS in the Lab. 
 
 
-   
+ ![image](https://user-images.githubusercontent.com/71229951/189194616-bbc3ab87-b598-4015-8c06-0725612684aa.png)
+
+
+* Using these, the project was to set up this (linked below) packet tracer file.
+
+ 
+ ![image](https://user-images.githubusercontent.com/71229951/189194984-a706cd0b-8f35-4f74-b53f-13401b06145d.png)
+ 
+
+
+## ## Process
+
+* Add all of the Vlans to the databases on the switches
+
+
+**USEFUL COMMANDS WHILE DOING THIS**
+
+
+* (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+
+
+* (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
+
+* Next was to config end devices (Laptops, PCs, Lab PCs)
+
+* In settings, set the proper IP, Gateway, and Subnet According to the aforementioned chart. 
+
+* Next, Config Trunk Ports on the Core Switches so they can communicate.
+
+* Then enable routing on the core switches.
+
+**USEFUL COMMANDS WHILE DOING THIS**
+
+* (config)ip routing (turns on routing on multilayer switches)
+
+* (config)interface vlan 100 (brings you into vlan interface config mode)
+
+* (config-if)ip address 10.116.100.1 255.255.255.0 (set the ip address of 10.116.100.1 for vlan 100 on a routing switch)
+      
+      * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
 
 
 
 
-## Important Key Words/Commands:
 
-* [Git Commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
+## Additional Tech Journal Notes
 
-## Problems and Solutions
+### Commands to navigate different modes:
 
-I had many issues with many parts of this lab.
-
-First, I was working to clone my Git and didn't realize I needed my PAT. This was an issue also because I wasn't able to verify without an SSH because there is no Copy Paste.
-
-Secondly, My docker machine bricked and now just shows a blank screen and is stuck in a boot loop. This had not caused too much issue, just had to ssh in order to use the machine. 
-
-The main issue I was unable to SSH without a password. The solution I had found was that the private key on Web01 was in the wrong directory and after a simple copy paste, my two day long error was solved. 
+* (Router>) - User Exec mode
+* (Router#) - "_enable_" - privileged EXEC mode
+* (Router(config)#) - "_config_" - Configuration Mode
+* Router(config-if)# - "_interface_" - Interface Configuration 
