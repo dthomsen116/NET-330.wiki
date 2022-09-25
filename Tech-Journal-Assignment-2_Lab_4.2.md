@@ -75,6 +75,14 @@ Screenshot of the network:
 
 > **Use the _(config)interface range FastEthernet 0/x-y_ Command**
 
+* Config The DHCP Server
+
+> * 
+
+> * 
+
+> * 
+
 
 ## Useful Commands (Specific to Lab)
 
