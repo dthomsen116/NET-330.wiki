@@ -5,48 +5,38 @@
 
 This lab focused on configuring a DHCP Server in Packet Tracer to assign IP's to laptops and workstations.
 
-## Notes
-* 
 
-* 
-
-* 
-
-* 
-
-
-## ## Process
+## Process
 
 * Using The Subneting table from last week, Configure the DHCP Server
 
-> * asdfasdf
+> * Enable DHCP
+
+> * Create a Pool for each VLAN according to your Subnet Table
+
+* Test that the new DHCP server works properly
+
+> * Done by adding a workstation and seeing if the DHCP address given is correct
+
+* Config the DHCP relay
+
+> * Using the ip helper-address command, inform the core switch of where the DHCP server is so it can be utilized
+
+> * Do this for each VLAN
+
+* Config the Clients to use DHCP
+
+> * Go into the client's settings and select DHCP
+
+> * Wait to make sure this address is correct. 
 
 
-**USEFUL COMMANDS WHILE DOING THIS**
 
+## Useful Commands
 
-* (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+* ip helper-address - Tells the core switch where the DHCP or DNS server is so it can be used.
 
-
-* (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
-
-* Next was to config end devices (Laptops, PCs, Lab PCs)
-
-* In settings, set the proper IP, Gateway, and Subnet According to the aforementioned chart. 
-
-* Next, Config Trunk Ports on the Core Switches so they can communicate.
-
-* Then enable routing on the core switches.
-
-**USEFUL COMMANDS WHILE DOING THIS**
-
-* (config)ip routing (turns on routing on multilayer switches)
-
-* (config)interface vlan 100 (brings you into vlan interface config mode)
-
-* (config-if)ip address 10.116.100.1 255.255.255.0 (set the ip address of 10.116.100.1 for vlan 100 on a routing switch)
-      
-      * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
+* 
 
 
 
@@ -55,9 +45,4 @@ This lab focused on configuring a DHCP Server in Packet Tracer to assign IP's to
 
 ## Additional Tech Journal Notes
 
-### Commands to navigate different modes:
 
-* (Router>) - User Exec mode
-* (Router#) - "_enable_" - privileged EXEC mode
-* (Router(config)#) - "_config_" - Configuration Mode
-* Router(config-if)# - "_interface_" - Interface Configuration 
