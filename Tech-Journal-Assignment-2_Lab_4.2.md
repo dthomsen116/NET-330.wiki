@@ -41,10 +41,23 @@ Screenshot:
 
 > * Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing)
 
+Screenshot of the network:
+
+![image](https://user-images.githubusercontent.com/71229951/192163665-d1bac513-e642-4742-b12f-571b11a414ab.png)
 
 
 
 ### Build the Network
+
+* Config the Border Router
+
+> * Enable 
+
+> *
+
+> *
+
+> *
 
 
 ## Useful Commands (Specific to Lab)
