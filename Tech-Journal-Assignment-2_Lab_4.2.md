@@ -75,21 +75,50 @@ Screenshot of the network:
 
 > **Use the _(config)interface range FastEthernet 0/x-y_ Command**
 
-* Config The DHCP Server
+* Config The DHCP Server (make sure to enable DHCP Services)
 
-> * 
+> * Assign the Proper IP address from MGMT Subnet
 
-> * 
+> * Create all the DHCP Pools (As explained in the last lab)
 
-> * 
+> * Connect server to Data Center Core switch
+
+> * Use the _ip helper-address_ command
+
+* Config the Clients for the North Wing Edge
+
+> * With a working DHCP, this should be pretty easy (where I had run into issues: See the Issues section)
+
+> * Using the ports assigned, the clients should automatically get the proper IP addresses
+
+* Config the DNS (make sure to enable DNS Services)
+
+> * Assign the Proper IP address from MGMT Subnet
+
+> * Connect to Data-Center-Core Switch 
+
+> * Create A records (dns.sixteen.com for DNS; dhcp.sixteen.com for DHCP)
+
+> * Update DHCP to resolve the DNS to the Clients
 
 
 ## Useful Commands (Specific to Lab)
 
-* 
+All commands have been mentioned previously
 
 ## Additional Tech Journal Notes
  
+N/A
 
 ## Any issues you encountered
+
+I had a few issues all relating to the setup of the DHCP and DNS servers.
+
+* While setting up, the DHCP server was giving me incorrect addresses.
+
+> * The remedy was to make sure that the VLANs were all set up on all the switches, as well as making sure the helper address command was used properly.
+
+* I had also run into issues with DNS not working
+
+> * This was solved easily because the issue was I forgot to add the DNS server into the DHCP settings so the clients didnt even have the DNS address. After adding it to the DCHP settings, It was remidied. 
 
