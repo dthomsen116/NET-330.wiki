@@ -51,13 +51,29 @@ Screenshot of the network:
 
 * Config the Border Router
 
-> * Enable 
+> * Enable Routing
 
-> *
+> * Add Vlans to router
 
-> *
+> * Add IPs to VLAN interfaces
 
-> *
+> * Config Trunk Ports to Core Switches
+
+* Config the Core Switches
+
+> * Add VLANS
+
+> * Configure trunk ports to connect router and edge switch
+
+* Config the Edge Switches
+
+> * Assign 6 ports to Clinic
+
+> * Assign 4 ports to Visitor
+
+> * Assign 6 ports to Office
+
+> **Use the _(config)interface range FastEthernet 0/x-y_ Command**
 
 
 ## Useful Commands (Specific to Lab)
