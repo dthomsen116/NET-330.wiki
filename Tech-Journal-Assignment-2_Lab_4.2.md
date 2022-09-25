@@ -31,6 +31,19 @@ Screenshot:
 
 ### Design the Network 
 
+* Make the Border, Core, and Edge boundaries
+
+> * Border/Distribution: Hospital Router 
+
+> * Core: North-Core, South-Core, and Data-Center-Core switches
+
+> * Core: Two Servers, DHCP and DNS
+
+> * Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing)
+
+
+
+
 ### Build the Network
 
 
