@@ -6,6 +6,8 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 4-1: Console to Cisco Multi-Layer Switch](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-2:--Lab-4.1)
 
+* [Lab 4-2: Small Enterprise-Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-2_Lab_4.2)
+
 
 
 
