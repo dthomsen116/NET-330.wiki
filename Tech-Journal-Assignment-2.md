@@ -60,5 +60,14 @@ This lab focused on configuring a DHCP Server in Packet Tracer to assign IP's to
 
 ### Assigning ip helper addresses
 
+* Assign the DHCP server an IP from the MGMT subnet
+
+* This IP is the "ip helper-address"
+
+* Tell the Core switch this by using the ip helper-address command 
+
+* Repeat this step for all VLANs
+
 ### Any issues you encountered
 
+I didnt have too many issues with this lab. The issues I had run into were mainly just small formatting ones within the Server Pools or within commands being entered into the CLI.
