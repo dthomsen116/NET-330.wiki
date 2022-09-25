@@ -10,6 +10,25 @@ This lab focused on designing and building a small enterprise network (in Packet
 
 ### Plan the Subnet
 
+* Create a new subnet using 10.16.0.0/8 (The second octet is a variable for each student, I used 16)
+
+* Make a table including:
+
+> * Default Subnet (VLAN 1) used for networking services such as DHCP and DNS (150 IP's)
+
+> * "Counseling" VLAN used by mental health practice (150 IPs)
+
+> * "Office" VLAN used for administrative staff (300 IP's)
+
+> * "Visitor" VLAN used by patients and guests (300 IP's)
+
+> * "Clinic" VLAN used for Dr.'s and Nurses (300 IP's)
+
+Screenshot:
+
+![image](https://user-images.githubusercontent.com/71229951/192163504-31cd9b1c-11c6-41fd-9629-7818d74cf793.png)
+
+
 ### Design the Network 
 
 ### Build the Network
