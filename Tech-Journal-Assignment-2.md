@@ -32,17 +32,33 @@ This lab focused on configuring a DHCP Server in Packet Tracer to assign IP's to
 
 
 
-## Useful Commands
+## Useful Commands (Specific to Lab)
 
 * ip helper-address - Tells the core switch where the DHCP or DNS server is so it can be used.
 
-* 
-
-
-
+* ipconfig /renew - renews the ip address given from the DHCP
 
 
 
 ## Additional Tech Journal Notes
 
+### How to create pools
+
+* Navigate to the DHCP server config
+
+* Enable DHCP Services
+
+* Fill in the information for each specific pool to make sure it is properly configured for each VLAN
+
+### Working with serverPool
+
+* There are a few issues that can be avoided by simply making sure the Server pools are done properly
+
+> * Make sure the Gateway, Subnet Mask, and Ip starting address are all correct so it doesnt malfunction later into the project
+
+> * Make sure the Subnet Chart is correct so there are minimal issues while setting up and defining the pools
+
+### Assigning ip helper addresses
+
+### Any issues you encountered
 
