@@ -1,3 +1,8 @@
+## Goal 
+
+![image](https://user-images.githubusercontent.com/71229951/193416876-17cc77bc-0d1a-4a2a-94ce-fa38ee209e4e.png)
+
+
 ## Setup
 
 **GROUP: West** 
