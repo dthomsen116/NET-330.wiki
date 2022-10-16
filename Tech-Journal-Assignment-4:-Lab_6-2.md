@@ -1,124 +1,75 @@
-# Lab 4-2: Small Enterprise-Class Lab
+## Goal 
 
+![image](https://user-images.githubusercontent.com/71229951/196048266-8ce0adf9-4662-42a8-943e-c87e59df68a0.png)
 
-## Common Responses
+## Setup
 
-This lab focused on designing and building a small enterprise network (in Packet Tracer) for a community healthcare facility.
+![image](https://user-images.githubusercontent.com/71229951/196048291-ecb54d4f-a940-42e3-bbd7-71c03beb1d96.png)
 
 
-## Process
+## Configs
 
-### Plan the Subnet
 
-* Create a new subnet using 10.16.0.0/8 (The second octet is a variable for each student, I used 16)
+### Config the Router interfaces
 
-* Make a table including:
+* Same commands as last lab to set up the two routers:
 
-> * Default Subnet (VLAN 1) used for networking services such as DHCP and DNS (150 IP's)
+>  * On Router 1: FE 0/0 192.168.0.1/24 and Serial 0/0/0 30.0.0.1/8
 
-> * "Counseling" VLAN used by mental health practice (150 IPs)
+>  * On Router 2: FE 0/0 20.0.0.1/8 and Serial 0/0/0 30.0.0.2/8
 
-> * "Office" VLAN used for administrative staff (300 IP's)
 
-> * "Visitor" VLAN used by patients and guests (300 IP's)
+### Config the Routing
 
-> * "Clinic" VLAN used for Dr.'s and Nurses (300 IP's)
+* On R1: Set the default route to router 2
 
-Screenshot:
+> `ip route 0.0.0.0 0.0.0.0 30.0.0.2`
 
-![image](https://user-images.githubusercontent.com/71229951/192163504-31cd9b1c-11c6-41fd-9629-7818d74cf793.png)
 
+### Config PAT on R1
 
-### Design the Network 
+* Define the Inside and Outside Interfaces
 
-* Make the Border, Core, and Edge boundaries
+> using the `ip nat  inside/outside` command
 
-> * Border/Distribution: Hospital Router 
+* Create an Address Pool named "test"
 
-> * Core: North-Core, South-Core, and Data-Center-Core switches
+> `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
-> * Core: Two Servers, DHCP and DNS
+* Assign pool and access rule to interface with nat statement 
 
-> * Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing)
+> `R1(config)#ip nat inside source list 1 pool test overload`
 
-Screenshot of the network:
 
-![image](https://user-images.githubusercontent.com/71229951/192163665-d1bac513-e642-4742-b12f-571b11a414ab.png)
 
+## Testing
 
+* Should Now be able to access the web server 20.0.0.2 from any of the pcs
 
-### Build the Network
+* Access the page from multiple devices and screenshot the NAT table to show connections
 
-* Config the Border Router
+> ![image](https://user-images.githubusercontent.com/71229951/196048660-a0741e9c-e644-442f-8138-6799a87c71cb.png)
 
-> * Enable Routing
+## Useful Commands
 
-> * Add Vlans to router
+* `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
-> * Add IPs to VLAN interfaces
+> Creates the NAT pool
 
-> * Config Trunk Ports to Core Switches
+* `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
 
-* Config the Core Switches
+> creates an access list defining who can use the IP pool "test"
 
-> * Add VLANS
+* `R1(config)#ip nat inside source list 1 pool test overload`
 
-> * Configure trunk ports to connect router and edge switch
+> basically saying that access-list 1 (192.168 addresses) can be translated to the PAT IP' from pool "test" when going from the "inside" to "outside".
 
-* Config the Edge Switches
+* `sh ip nat translations`
 
-> * Assign 6 ports to Clinic
+> shows the NAT table 
 
-> * Assign 4 ports to Visitor
 
-> * Assign 6 ports to Office
+## Issues Ran Into
+* N/A
 
-> **Use the _(config)interface range FastEthernet 0/x-y_ Command**
-
-* Config The DHCP Server (make sure to enable DHCP Services)
-
-> * Assign the Proper IP address from MGMT Subnet
-
-> * Create all the DHCP Pools (As explained in the last lab)
-
-> * Connect server to Data Center Core switch
-
-> * Use the _ip helper-address_ command
-
-* Config the Clients for the North Wing Edge
-
-> * With a working DHCP, this should be pretty easy (where I had run into issues: See the Issues section)
-
-> * Using the ports assigned, the clients should automatically get the proper IP addresses
-
-* Config the DNS (make sure to enable DNS Services)
-
-> * Assign the Proper IP address from MGMT Subnet
-
-> * Connect to Data-Center-Core Switch 
-
-> * Create A records (dns.sixteen.com for DNS; dhcp.sixteen.com for DHCP)
-
-> * Update DHCP to resolve the DNS to the Clients
-
-
-## Useful Commands (Specific to Lab)
-
-All commands have been mentioned previously
-
-## Additional Tech Journal Notes
- 
-N/A
-
-## Any issues you encountered
-
-I had a few issues all relating to the setup of the DHCP and DNS servers.
-
-* While setting up, the DHCP server was giving me incorrect addresses.
-
-> * The remedy was to make sure that the VLANs were all set up on all the switches, as well as making sure the helper address command was used properly.
-
-* I had also run into issues with DNS not working
-
-> * This was solved easily because the issue was I forgot to add the DNS server into the DHCP settings so the clients didnt even have the DNS address. After adding it to the DCHP settings, It was remidied. 
-
+> Was a pretty easy lab with smooth sailing
