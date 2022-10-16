@@ -70,7 +70,7 @@ For Router 2:
 > setting a static rule for NAT
 
 
-## Issues We Ran Into
+## Issues Ran Into
 * N/A
 
 > Was a pretty easy lab with smooth sailing
