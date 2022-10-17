@@ -8,6 +8,10 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 4-2: Small Enterprise-Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-2_Lab_4.2)
 
+* [Lab 5-1: Class Lab Small Enterprise](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-3:-Lab_5_1)
 
+* [Lab 6-1 NAT Configuration - Static NAT](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-4:-Lab_6-1)
 
+* [Lab 6-2 NAT Configuration - PAT](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-4:-Lab_6-2)
 
+* [Lab 6-3 NAT LAB 3- Champlain Example Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-4:-Lab_6-3)
