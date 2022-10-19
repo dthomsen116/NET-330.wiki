@@ -22,7 +22,7 @@ This lab focused on Creating, Designing, and Building a Network, with Subnets an
  
 
 
-## ## Process
+## Process
 
 * Add all of the Vlans to the databases on the switches
 
