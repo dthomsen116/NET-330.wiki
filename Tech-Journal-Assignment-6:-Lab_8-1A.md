@@ -1,6 +1,6 @@
 # Goal 
 
-**This is a Group Lab - with each group setting up there own edge switch and Distribution Router**
+**This is a Group Lab - with each group setting up their own edge switch and Distribution Router**
 
 **Goal: Have PC's on both of your group's internal VLANs access the public web server**
 
