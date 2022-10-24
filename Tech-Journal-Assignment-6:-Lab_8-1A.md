@@ -48,15 +48,19 @@
 
 ## Setup Config
 
-![unnamed](https://user-images.githubusercontent.com/71229951/197599508-265f2465-6950-4f0b-8206-99984a75518a.png)
+![](https://user-images.githubusercontent.com/71229951/197599508-265f2465-6950-4f0b-8206-99984a75518a.png)
 
 ## OSPF
 
-![unnamed](https://user-images.githubusercontent.com/71229951/197600331-bfed664c-0599-4eb7-839c-a71356e70ceb.png)
+![](https://user-images.githubusercontent.com/71229951/197600331-bfed664c-0599-4eb7-839c-a71356e70ceb.png)
 
 ## Testing Pings
 
-![image](https://user-images.githubusercontent.com/71229951/197602064-df2166e1-f112-4865-b6fd-5d06048bc5f2.png)
+![](https://user-images.githubusercontent.com/71229951/197602064-df2166e1-f112-4865-b6fd-5d06048bc5f2.png)
+
+## show ip route
+
+![](https://user-images.githubusercontent.com/71229951/197602602-8fe80020-a1d1-4da1-aac8-3eeff4f4b742.png)
 
 
 # Commands
