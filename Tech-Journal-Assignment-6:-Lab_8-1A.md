@@ -26,11 +26,23 @@
 
 > West -> WestSwitch: 10.17.40.1/24
 
+> Kali Box: 10.17.40.2/24
+
 ## Config OSPF
 
 * Turn on OSPF
 
 * Set addresses and areas 
+
+## Config Kali Box
+
+* Set IP address via nmtui
+
+* Plug into the Router
+
+* Ping Gateway and make sure it works
+
+* Ping Other computers on the network to test 
 
 # Screenshots
 
@@ -41,6 +53,11 @@
 ## OSPF
 
 ![unnamed](https://user-images.githubusercontent.com/71229951/197600331-bfed664c-0599-4eb7-839c-a71356e70ceb.png)
+
+## Testing Pings
+
+![image](https://user-images.githubusercontent.com/71229951/197602064-df2166e1-f112-4865-b6fd-5d06048bc5f2.png)
+
 
 # Commands
 
@@ -54,4 +71,4 @@
 
 # Issues We Ran Into
 
-
+N/A - Pretty Smooth Sailing
