@@ -32,17 +32,17 @@
 
 * Set addresses and areas 
 
-## Screenshots
+# Screenshots
 
-### Setup Config
+## Setup Config
 
 ![unnamed](https://user-images.githubusercontent.com/71229951/197599508-265f2465-6950-4f0b-8206-99984a75518a.png)
 
-### OSPF
+## OSPF
 
 ![unnamed](https://user-images.githubusercontent.com/71229951/197600331-bfed664c-0599-4eb7-839c-a71356e70ceb.png)
 
-## Commands
+# Commands
 
 * `router ospf 1`
 
@@ -52,6 +52,6 @@
 
 > sets the addresses and the areas to use for OSPF
 
-## Issues We Ran Into
+# Issues We Ran Into
 
 
