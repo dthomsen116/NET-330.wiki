@@ -2,47 +2,37 @@
 
 **This is a Group Lab - with each group setting up their own Router**
 
-**Goal: In conjunction with configuring the network in Packet Tracer - as a class, we will build a similar network using hardware. Working in a group, you will be responsible for configuring one of the routers.**
+**Goal: In conjunction with configuring the network in Packet Tracer - as a class, we will build a similar network using hardware. Working in a group, you will be responsible for configuring one of the routers.  **
 
 # Setup
 
-### IP Assignments
-
-![image](https://user-images.githubusercontent.com/71229951/197598191-c6090f7b-d5f8-45b8-857a-4815f883b56b.png)
-
-
 ### Network Diagram
 
-![image](https://user-images.githubusercontent.com/71229951/197598144-e1cf9adb-c1e9-4d93-a2fc-8e1f431ed1ee.png)
-
+![image](https://user-images.githubusercontent.com/71229951/199079294-0b6b5723-f5dc-47fa-a69e-cbfb9b2b931d.png)
 
 # Config
+
+* Write Erase to start fresh
 
 * Set Hostname
 
 * Set the IP addresses 
 
-> West -> Data Center: 10.17.1.34/30
+> FE 0/0: 192.168.1.2/30 
 
-> West -> WestSwitch: 10.17.40.1/24
+> FE 0/1: 192.168.3.2/30
 
-> Kali Box: 10.17.40.2/24
+## Config BGP
 
-## Config OSPF
+* Turn on BGP
 
-* Turn on OSPF
+* Define Router instance
 
-* Set addresses and areas 
+* Identify Peers/Neighbors
 
-## Config Kali Box
+* Advertise Network (See Commands)
 
-* Set IP address via nmtui
 
-* Plug into the Router
-
-* Ping Gateway and make sure it works
-
-* Ping Other computers on the network to test 
 
 # Screenshots
 
@@ -50,17 +40,6 @@
 
 ![](https://user-images.githubusercontent.com/71229951/197599508-265f2465-6950-4f0b-8206-99984a75518a.png)
 
-## OSPF
-
-![](https://user-images.githubusercontent.com/71229951/197600331-bfed664c-0599-4eb7-839c-a71356e70ceb.png)
-
-## Testing Pings
-
-![](https://user-images.githubusercontent.com/71229951/197602064-df2166e1-f112-4865-b6fd-5d06048bc5f2.png)
-
-## show ip route
-
-![](https://user-images.githubusercontent.com/71229951/197602602-8fe80020-a1d1-4da1-aac8-3eeff4f4b742.png)
 
 
 # Commands
