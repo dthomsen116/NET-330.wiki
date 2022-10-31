@@ -30,28 +30,50 @@
 
 * Identify Peers/Neighbors
 
-* Advertise Network (See Commands)
+* Advertise Network 
 
+
+(See [Commands](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_9-Class-Hardware-Lab#commands))
+
+## Test Pings
+
+* Ping 192.168.1.1 which is the Vermont ISP neighboring our network
+
+![image](https://user-images.githubusercontent.com/71229951/199086695-8f8ae59a-a005-42b2-92dd-f088e5edc9b8.png)
+
+* Ping 10.15.6.1 which is the Partner Company
+
+![unnamed](https://user-images.githubusercontent.com/71229951/199085082-2e1fed86-e637-43d1-bb2a-29134e6fc6e9.png)
 
 
 # Screenshots
 
 ## Setup Config
 
-![](https://user-images.githubusercontent.com/71229951/197599508-265f2465-6950-4f0b-8206-99984a75518a.png)
+### Show Run
+
+![unnamed](https://user-images.githubusercontent.com/71229951/199085115-01261b3d-b0ac-4430-b879-14d24f3e3dbb.png)
+
+### Show BGP
+
+![unnamed](https://user-images.githubusercontent.com/71229951/199085132-9e78f55a-102e-47f8-976a-cdd206631fce.png)
 
 
 
 # Commands
 
-* `router ospf 1`
+* Define Router instance
 
-> Allows router to use OSPF routing
+> `router bgp _AS-NUMBER-FOR-ROUTER_`
 
-* `network (x.x.x.x - ip adress) (x.x.x.x - wildcard mask) area 0`
+* Identify Peers/Neighbors
 
-> sets the addresses and the areas to use for OSPF
+> `(config-router)neighbor "ip-of-peer" remote-as "as-number-of-peer"`
 
+* Advertise Network
+
+> `(config-router) network "network-address" mask "network-mask"`
+ 
 # Issues We Ran Into
 
 N/A - Pretty Smooth Sailing
