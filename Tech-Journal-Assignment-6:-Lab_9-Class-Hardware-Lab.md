@@ -2,7 +2,7 @@
 
 **This is a Group Lab - with each group setting up their own Router**
 
-**Goal: In conjunction with configuring the network in Packet Tracer - as a class, we will build a similar network using hardware. Working in a group, you will be responsible for configuring one of the routers.  **
+**Goal: In conjunction with configuring the network in Packet Tracer - as a class, we will build a similar network using hardware. Working in a group, you will be responsible for configuring one of the routers.**
 
 # Setup
 
