@@ -16,4 +16,4 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 6-3 NAT LAB 3- Champlain Example Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-4:-Lab_6-3)
 
-* [Lab 7](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-5:-Lab_7)
+* [Lab 7 - In Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-5:-Lab_7)
