@@ -1,100 +1,94 @@
 # Goal 
 
-**This is a Group Lab - with each group setting up their own Router**
-
-**Goal: In conjunction with configuring the network in Packet Tracer - as a class, we will build a similar network using hardware. Working in a group, you will be responsible for configuring one of the routers.**
+**Goal: Foster 202 Co. has a main office in Burlington and a smaller office in Montreal.  They are connected by a T1 Serial link.**
 
 # Setup
 
 ### Network Diagram
 
-![image](https://user-images.githubusercontent.com/71229951/199079294-0b6b5723-f5dc-47fa-a69e-cbfb9b2b931d.png)
+![image](https://user-images.githubusercontent.com/71229951/200351700-1f479fa1-7223-4066-a01b-90c9a5ab1598.png)
 
-# Config
+# Config Routers
 
-* Write Erase to start fresh
+## Config BTV-Router
 
 * Set Hostname
 
 * Set the IP addresses 
 
-> FE 0/0: 192.168.1.2/30 
+> FE 0/0: 172.16.10.1/24
 
-> FE 0/1: 192.168.3.2/30
+> Serial 0/1/0: 172.16.0.1/24
 
-## Config BGP
+* Setup OSPF
 
-* Turn on BGP
+> default-information originate
 
-* Define Router instance
+> `network 172.16.10.0 0.0.0.255 area 0`
 
-* Identify Peers/Neighbors
+> `network 172.16.0.0 0.0.0.3 area 0`
 
-* Advertise Network 
+## Config BTV-MLS
 
+* Set Hostname
 
-(See [Commands](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_9-Class-Hardware-Lab#commands))
+* Set up Vlans
 
-## Test Pings
+> `vlan 5`
 
-* Ping 192.168.1.1 which is the Vermont ISP neighboring our network
+> `name users`
 
-![image](https://user-images.githubusercontent.com/71229951/199086695-8f8ae59a-a005-42b2-92dd-f088e5edc9b8.png)
+> `vlan 6`
 
-* Ping 10.15.6.1 which is the Partner Company
+> `name DC`
 
-![unnamed](https://user-images.githubusercontent.com/71229951/199085082-2e1fed86-e637-43d1-bb2a-29134e6fc6e9.png)
+* Set up IP
 
-## Additional config
+* VLAN 5 Interface
 
-### MLS
+> ip address 172.16.5.1 255.255.255.0
 
-![BTV-MLS](https://user-images.githubusercontent.com/71229951/199087442-1f83ee7a-64ae-429f-819f-b13fa95b2af8.PNG)
+* VLAN 6 Interface
 
-### Vermont ISP Config 
+> ip address 172.16.6.1 255.255.255.0
 
-![image](https://user-images.githubusercontent.com/71229951/199087690-e515383d-5793-4a6d-bafb-5a2e0d2307c8.png)
+* VLAN 10 Interface
 
-### Vermont BGP
+> ip address 172.16.10.1 255.255.255.0
 
-![image](https://user-images.githubusercontent.com/71229951/199087778-1e34a883-b9f9-4eaf-a9c2-9ee8a5db2f39.png)
+* Set OSPF
 
-### Partner Co. Config
+> router ospf 1
 
-![unnamed](https://user-images.githubusercontent.com/71229951/199088286-26d84f1e-18a6-417b-a7cf-da1a5d4d6066.png)
+> network 172.16.5.0 0.0.0.255 area 0
 
-### Partner Co. BGP
+> network 172.16.6.0 0.0.0.255 area 0
 
-![unnamed](https://user-images.githubusercontent.com/71229951/199088535-ab643750-13b2-40c3-b45a-f3238277792f.jpg)
+> network 172.16.10.0 0.0.0.255 area 0
 
+## Config MTL-Router
 
-# Screenshots
+* Set Hostname
 
-## Setup Config
+* Set the IP addresses 
 
-### Show Run
+> FE 0/0: 172.16.20.1/24
 
-![unnamed](https://user-images.githubusercontent.com/71229951/199085115-01261b3d-b0ac-4430-b879-14d24f3e3dbb.png)
+> Serial 0/1/0: 172.16.0.2/30
 
-### Show BGP
+* Set up OSPF
 
-![unnamed](https://user-images.githubusercontent.com/71229951/199085132-9e78f55a-102e-47f8-976a-cdd206631fce.png)
+> router ospf 1
+
+> network 172.16.20.0 0.0.0.255 area 0
+
+> network 172.16.0.0 0.0.0.3 area 0
 
 
 
 # Commands
 
-* Define Router instance
-
-> `router bgp _AS-NUMBER-FOR-ROUTER_`
-
-* Identify Peers/Neighbors
-
-> `(config-router)neighbor "ip-of-peer" remote-as "as-number-of-peer"`
-
-* Advertise Network
-
-> `(config-router) network "network-address" mask "network-mask"`
+No New Commands
  
 # Issues We Ran Into
 
