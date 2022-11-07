@@ -18,5 +18,5 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 7 - In Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-5:-Lab_7)
 
-* [Lab 8 - In Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-5:-Lab_7)
+* [Lab 8 - In Class Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_8-1A)
 
