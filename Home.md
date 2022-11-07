@@ -20,5 +20,5 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 8 - In Class Lab OSPF](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_8-1A)
 
-* [Lab 9 - In Class Lab BGP]()
+* [Lab 9 - In Class Lab BGP](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_9-Class-Hardware-Lab)
 
