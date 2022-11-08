@@ -82,7 +82,7 @@ A Note: all routers ETH0 is set by default to 192.168.1.1/24
 
 ![unnamed](https://user-images.githubusercontent.com/71229951/200626382-645fe363-f90c-4d42-b07b-31fba9fb4dcd.jpg)
 
-(The name was left by the previous group who used the router, but we thought it was funny so we kept it)
+_(^^The name was left by the previous group who used the router, but we thought it was funny so we kept it)_
 
 ![unnamed](https://user-images.githubusercontent.com/71229951/200626411-85293217-72fb-42f1-9433-d5098a91e5b1.jpg)
 
