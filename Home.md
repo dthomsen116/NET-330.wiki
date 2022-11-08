@@ -22,3 +22,6 @@ Welcome to the NET-330 Tech Journal! Click on the links below to access each lab
 
 * [Lab 9 - In Class Lab BGP](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_9-Class-Hardware-Lab)
 
+* [Lab 9 - Build A Network](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-6:-Lab_9-1-Build-a-Network:-Challenge-1)
+
+* [Lab 10 - In Class IPSEC Lab](https://github.com/dthomsen116/NET-330/wiki/Tech-Journal-Assignment-1_Lab_10-IPSEC-Hardware-Lab)
